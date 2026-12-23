@@ -1,174 +1,136 @@
 [[package]]
 name = "admin"
-version = "0.26.1"
-source = "registry+admin?0.26.1#QmTg3UpUh3RTZ9LWJX94ekCracGkmEP9QTrouTfUnunRuo!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = [
-    "ownership registry+ownership?0.26.0#QmbVoNUrvCTyQTdE8ZP83XxTQQVzhrevfMqk1rAJAkMFVo!",
-    "src5 registry+src5?0.8.0#QmNRPZrPHFBiEAyWPU8gesdPsD2zb3cMKwEgxJwV1ZEjyD!",
+    "ownership",
+    "src5",
     "std",
 ]
 
 [[package]]
 name = "asset"
-version = "0.26.1"
-source = "registry+asset?0.26.1#QmRX3CYxadKPi2pz7aFNoHmTrEYK7TfBv3D8mzDmvcniAQ!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = [
-    "src20 registry+src20?0.8.0#QmSwYjybtdvSF3Ey9RncVUUaFaWsizSBNgAtY9JoyaAHvh!",
-    "src7 registry+src7?0.8.0#QmbDHPdbKzpRg31bxNNLHQ6pyreH2GjHiXjnR7aKoNC2Y5!",
+    "src20",
+    "src7",
     "std",
 ]
 
 [[package]]
+name = "big_int"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
+dependencies = ["std"]
+
+[[package]]
 name = "bytecode"
-version = "0.26.1"
-source = "registry+bytecode?0.26.1#QmYA2woBH2KKMz1Fupir5PyqvWjBwqB6UQnJGQdVRvF28b!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = ["std"]
 
 [[package]]
 name = "merkle"
-version = "0.26.1"
-source = "registry+merkle?0.26.1#QmbrnpYio3sd6WjzDdpuc7iu8M9NLp9S8WMAshfnzJx9L7!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = ["std"]
 
 [[package]]
 name = "ownership"
-version = "0.26.0"
-source = "registry+ownership?0.26.0#QmbVoNUrvCTyQTdE8ZP83XxTQQVzhrevfMqk1rAJAkMFVo!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = [
-    "src5 registry+src5?0.8.0#QmNRPZrPHFBiEAyWPU8gesdPsD2zb3cMKwEgxJwV1ZEjyD!",
-    "std",
-]
-
-[[package]]
-name = "ownership"
-version = "0.26.1"
-source = "registry+ownership?0.26.1#QmcmRuXsD2ZaE74nZ5vGxc1QhYJhjQKMwho6ZfkYt1cs6Q!"
-dependencies = [
-    "src5 registry+src5?0.8.0#QmNRPZrPHFBiEAyWPU8gesdPsD2zb3cMKwEgxJwV1ZEjyD!",
+    "src5",
     "std",
 ]
 
 [[package]]
 name = "pausable"
-version = "0.26.1"
-source = "registry+pausable?0.26.1#QmapdwdUETu3aWXa5xnjdsgqDWhh9WnGkYQcBi7UqfWsrL!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = ["std"]
 
 [[package]]
 name = "queue"
-version = "0.26.1"
-source = "registry+queue?0.26.1#QmUtXdcMtBULg6WjUwto7XTfAD5d1XY3rAuvNcpGsEyTse!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = ["std"]
 
 [[package]]
 name = "reentrancy"
-version = "0.26.1"
-source = "registry+reentrancy?0.26.1#QmSgL8w74XSe54aQH7ySQUA2Bc3abTNnN15jVrynRJrFRE!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = ["std"]
 
 [[package]]
 name = "signed_int"
-version = "0.26.1"
-source = "registry+signed_int?0.26.1#QmWB8r7jN9bE1sVUJzQoTCbsTXyL6qB55mSfeicd6EtoAo!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = ["std"]
 
 [[package]]
 name = "src10"
-version = "0.8.1"
-source = "registry+src10?0.8.1#QmQoWxV9GzikpETF53BmhvvjJ7Gtw5ikiXBsDAmFvgNJG5!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "src11"
-version = "0.8.1"
-source = "registry+src11?0.8.1#QmXbhmSuE6dPVxWYZG6W11rNQdgrvNoT7QYMLcpTTiVnuC!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "src12"
-version = "0.8.1"
-source = "registry+src12?0.8.1#QmQZwvkJatLtu6MrbDQXh4v1GGzJbKSdeEqPLhxAA1yoZk!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "src14"
-version = "0.8.0"
-source = "registry+src14?0.8.0#QmQduNaJgjotgw2tz5KLv18PckFZP6zLH3Wzk7mqLfwgcu!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = [
-    "src5 registry+src5?0.8.0#QmNRPZrPHFBiEAyWPU8gesdPsD2zb3cMKwEgxJwV1ZEjyD!",
-    "std",
-]
-
-[[package]]
-name = "src14"
-version = "0.8.1"
-source = "registry+src14?0.8.1#QmVSGf3k13sfJCN2FQcTJAhXa8bmpdBRSbHWTXcuxoaAkt!"
-dependencies = [
-    "src5 registry+src5?0.8.0#QmNRPZrPHFBiEAyWPU8gesdPsD2zb3cMKwEgxJwV1ZEjyD!",
+    "src5",
     "std",
 ]
 
 [[package]]
 name = "src15"
-version = "0.8.1"
-source = "registry+src15?0.8.1#Qme2PnwhzWBVp3FN5U8jAG5ot1b2Mbg6naWULw1QeerX5L!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = [
-    "src7 registry+src7?0.8.0#QmbDHPdbKzpRg31bxNNLHQ6pyreH2GjHiXjnR7aKoNC2Y5!",
+    "src7",
+    "std",
+]
+
+[[package]]
+name = "src16"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
+dependencies = ["std"]
+
+[[package]]
+name = "src17"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
+dependencies = [
+    "merkle",
     "std",
 ]
 
 [[package]]
 name = "src20"
-version = "0.8.0"
-source = "registry+src20?0.8.0#QmSwYjybtdvSF3Ey9RncVUUaFaWsizSBNgAtY9JoyaAHvh!"
-dependencies = ["std"]
-
-[[package]]
-name = "src20"
-version = "0.8.1"
-source = "registry+src20?0.8.1#QmeJqNZFcPCUgKDWRjeKHQhEraMHX9n5sr8S9Vkt4wmnV1!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "src3"
-version = "0.8.1"
-source = "registry+src3?0.8.1#QmaRv83wVWP9UnUCtMMoJih9f8eCiA3k4MnH75m4zVZQ18!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "src5"
-version = "0.8.0"
-source = "registry+src5?0.8.0#QmNRPZrPHFBiEAyWPU8gesdPsD2zb3cMKwEgxJwV1ZEjyD!"
-dependencies = ["std"]
-
-[[package]]
-name = "src5"
-version = "0.8.1"
-source = "registry+src5?0.8.1#QmcUKCMFWYYpGzqSxZFn3d97MhQ9RAiEMoQGWjVE2AmMFN!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "src6"
-version = "0.8.1"
-source = "registry+src6?0.8.1#QmPe73uNLNf7SbK7am4aTTJagXjgAp3HuhHG38briWYPdq!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "src7"
-version = "0.8.0"
-source = "registry+src7?0.8.0#QmbDHPdbKzpRg31bxNNLHQ6pyreH2GjHiXjnR7aKoNC2Y5!"
-dependencies = ["std"]
-
-[[package]]
-name = "src7"
-version = "0.8.1"
-source = "registry+src7?0.8.1#QmfGnm1jMVLTgG7NgE5vVC4j2ngvbhgbqct7bAYaQjSAsq!"
+source = "git+https://github.com/FuelLabs/sway-standards?tag=v0.11.0#997223717337e14bd7fcb5c3d4981a466236b6e3"
 dependencies = ["std"]
 
 [[package]]
 name = "std"
-version = "0.72.0"
-source = "registry+std?0.72.0#QmTnRFTVHzAWatvZXEPVnaiJrs81CZLkYbEovHzPTyNyis!"
+source = "git+https://github.com/fuellabs/sway?tag=v0.73.1#080135433370bb2a8bf40d0ca4f37a49efe2fba0"
 
 [[package]]
 name = "swaypad"
@@ -176,9 +138,10 @@ source = "member"
 dependencies = [
     "admin",
     "asset",
+    "big_int",
     "bytecode",
     "merkle",
-    "ownership registry+ownership?0.26.1#QmcmRuXsD2ZaE74nZ5vGxc1QhYJhjQKMwho6ZfkYt1cs6Q!",
+    "ownership",
     "pausable",
     "queue",
     "reentrancy",
@@ -186,23 +149,24 @@ dependencies = [
     "src10",
     "src11",
     "src12",
-    "src14 registry+src14?0.8.1#QmVSGf3k13sfJCN2FQcTJAhXa8bmpdBRSbHWTXcuxoaAkt!",
+    "src14",
     "src15",
-    "src20 registry+src20?0.8.1#QmeJqNZFcPCUgKDWRjeKHQhEraMHX9n5sr8S9Vkt4wmnV1!",
+    "src16",
+    "src17",
+    "src20",
     "src3",
-    "src5 registry+src5?0.8.1#QmcUKCMFWYYpGzqSxZFn3d97MhQ9RAiEMoQGWjVE2AmMFN!",
+    "src5",
     "src6",
-    "src7 registry+src7?0.8.1#QmfGnm1jMVLTgG7NgE5vVC4j2ngvbhgbqct7bAYaQjSAsq!",
+    "src7",
     "std",
     "upgradability",
 ]
 
 [[package]]
 name = "upgradability"
-version = "0.26.1"
-source = "registry+upgradability?0.26.1#QmdpNGKga6FPGNsbAPuPAbPJwUqrPBz2aEBjBJie2BPkWt!"
+source = "git+https://github.com/FuelLabs/sway-libs?tag=v0.28.0#862c49302a2204fd2161eff7fcc3251a012d0cd1"
 dependencies = [
-    "src14 registry+src14?0.8.0#QmQduNaJgjotgw2tz5KLv18PckFZP6zLH3Wzk7mqLfwgcu!",
-    "src5 registry+src5?0.8.0#QmNRPZrPHFBiEAyWPU8gesdPsD2zb3cMKwEgxJwV1ZEjyD!",
+    "src14",
+    "src5",
     "std",
 ]
